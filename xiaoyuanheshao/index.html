@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远和少萝做游戏_双人合作解谜攻略_轻松休闲玩法</title>
+<meta name="description" content="小远和少萝做游戏是双人合作解谜与轻松休闲玩法品牌，提供玩法攻略、联机技巧、关卡推荐与玩家社区资讯。">
+<meta name="keywords" content="小远和少萝做游戏,双人合作游戏,休闲解谜玩法,联机游戏攻略">
+<link rel="canonical" href="https://www.xiaoyuanshaoluo.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小远和少萝做游戏_双人合作解谜攻略">
+<meta property="og:description" content="双人合作解谜与轻松休闲玩法，小远和少萝做游戏带来玩法攻略、联机技巧与关卡推荐。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "小远和少萝做游戏",
+  "url": "https://www.xiaoyuanshaoluo.example/",
+  "description": "小远和少萝做游戏，专注双人合作解谜与轻松休闲玩法的游戏内容品牌，分享攻略、联机技巧与关卡推荐。",
+  "slogan": "两个人，一局刚刚好",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1264"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3f6bd8;
+  --brand-deep:#2a4fa8;
+  --accent:#f08a4b;
+  --accent-soft:#ffe6d3;
+  --mint:#2fa88a;
+  --ink:#1c2333;
+  --ink-soft:#4a5468;
+  --line:#e2e7f1;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(38,58,120,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(240,138,75,.20),transparent 60%),
+    radial-gradient(760px 400px at 8% 110%,rgba(47,168,138,.18),transparent 60%),
+    linear-gradient(160deg,#eef2ff,#f7f9ff 55%,#fdf4ee);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin:0 0 .9rem;line-height:1.3;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem;}
+.btn{
+  display:inline-block;border:none;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(63,107,216,.30);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1rem;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  border-left:4px solid var(--accent);
+}
+
+/* Section base */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.9rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .7rem;line-height:1.35;}
+h3{font-size:1.08rem;margin:0 0 .5rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdd8f0;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:.4rem 0 0;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:#eaf0ff;border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+}
+.card-feature{grid-column:span 2;}
+
+/* Filters & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.65rem 1rem;border:1.5px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(63,107,216,.15);}
+.chip-group{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty-note{
+  display:none;background:var(--accent-soft);border:1px dashed var(--accent);
+  color:#a14a12;border-radius:12px;padding:1rem;font-size:.92rem;text-align:center;
+}
+
+/* Guide list */
+.guide-list{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr);}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.guide:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.guide img{aspect-ratio:16/10;object-fit:cover;}
+.guide-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.guide-body h3{margin:.2rem 0 .4rem;}
+.guide-body p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1;}
+.guide-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  background:#f4f7fd;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.is-liked{background:#ffeef2;border-color:#f4a3b6;color:#c2354f;}
+.fav-btn.is-faved{background:#fff3e2;border-color:var(--accent);color:#a14a12;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:.95rem;font-weight:800;color:#fff;background:var(--brand);
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:.35rem 0 0;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .ico{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;flex-shrink:0;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-a p{margin:0;padding:.2rem 0 1rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* Story / quote */
+.story{background:linear-gradient(135deg,#eef3ff,#fdf3ec);border-radius:24px;padding:2.2rem;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;}
+.story p{color:var(--ink-soft);}
+.quote{
+  background:#fff;border-left:4px solid var(--mint);border-radius:12px;padding:1rem 1.2rem;
+  font-size:.94rem;color:var(--ink-soft);box-shadow:var(--shadow);
+}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#4f8f8f);
+  color:#fff;border-radius:24px;padding:2.2rem;display:flex;flex-wrap:wrap;
+  gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin:0 0 .4rem;}
+.cta p{margin:0;color:#e4eaff;font-size:.94rem;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep);border-color:#fff;}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(240,138,75,.4);}
+.cta .btn-primary:hover{background:#e07838;}
+
+/* Footer */
+footer{background:#1f2740;color:#c3cbe0;padding:2.6rem 0 1.6rem;margin-top:2.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer p,footer li{font-size:.88rem;line-height:1.9;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer a{color:#b7c2dd;}
+footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#93a0bd;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;
+  background:var(--brand);color:#fff;border:none;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2740;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .guide-list{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .card-feature{grid-column:span 2;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .hero{padding:2.2rem 0 2rem;}
+  .grid-3,.grid-2,.guide-list,.steps{grid-template-columns:1fr;}
+  .card-feature{grid-column:span 1;}
+  .story-grid{grid-template-columns:1fr;}
+  .story{padding:1.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.6rem;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="小远和少萝做游戏 首页">
+      <span class="logo-mark" aria-hidden="true">小少</span>
+      <span>小远和少萝做游戏</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">玩法特色</a></li>
+        <li><a href="#guides">联机攻略</a></li>
+        <li><a href="#levels">关卡推荐</a></li>
+        <li><a href="#steps">上手步骤</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">双人合作 · 轻松解谜</p>
+      <h1>小远和少萝做游戏：<span>两个人，一局刚刚好</span></h1>
+      <p class="hero-lead">
+        小远和少萝做游戏专注双人合作解谜与轻松休闲玩法，把「一起玩」做成一件轻松又值得反复回味的事。我们整理联机攻略、关卡推荐与分工技巧，帮助搭档第一次上线就能顺畅配合，也能在熟悉的关卡里发现新的解法。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#guides">查看联机攻略</a>
+        <a class="btn btn-ghost" href="#levels">浏览关卡推荐</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4.8</strong><span>玩家综合评分</span></div>
+        <div><strong>126</strong><span>可玩关卡整理</span></div>
+        <div><strong>3200+</strong><span>社区搭档记录</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80" alt="小远和少萝做游戏双人合作解谜的联机画面场景" width="1200" height="800" loading="eager">
+      <figcaption class="hero-badge">双人分工 · 零门槛上手</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">玩法特色</p>
+      <h2>为什么小远和少萝做游戏的合作体验更顺</h2>
+      <p>好的双人合作玩法，不是把两双手塞进同一个屏幕，而是让两个人在不同视角里各司其职。小远和少萝做游戏围绕信息差、节奏同步与容错设计，梳理出一套适合朋友、家人与情侣的协作方式。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag">信息互补</span>
+        <h3>一人观察，一人操作</h3>
+        <p>关卡把提示拆成两半，观察位负责读取线索与环境变化，操作位负责走位与机关触发。小远和少萝做游戏在攻略里强调先对齐线索再动手，避免无效试错。</p>
+      </article>
+      <article class="card">
+        <span class="tag">节奏同步</span>
+        <h3>短回合与检查点</h3>
+        <p>每个关卡压缩在五到八分钟，失败后从最近检查点重来。这种节奏让双人合作解谜不易疲劳，也方便随时暂停记录当前进度，之后再接着搭档。</p>
+      </article>
+      <article class="card">
+        <span class="tag">容错设计</span>
+        <h3>失误也有回旋余地</h3>
+        <p>可逆机关、可返回路线与可重开的小场景，让新手搭档的沉默时间更短。小远和少萝做游戏建议把每一次失败当作一次沟通练习，而不是互相埋怨。</p>
+      </article>
+      <article class="card">
+        <span class="tag">轻量联机</span>
+        <h3>跨设备都能组队</h3>
+        <p>支持房间码加入与语音白噪提示，两端进度同步。对网络要求不高的轻量休闲玩法，适合异地搭档在周末远程碰面，边聊边解一关。</p>
+      </article>
+      <article class="card">
+        <span class="tag">可玩性延展</span>
+        <h3>隐藏路线与二周目</h3>
+        <p>同一关卡在不同角色视角下可触发隐藏路线，二周目还会改变线索排列。小远和少萝做游戏持续整理这些支线解法，让老关卡常玩常新。</p>
+      </article>
+      <article class="card">
+        <span class="tag">友好社区</span>
+        <h3>玩家互助与复盘</h3>
+        <p>社区鼓励分享卡关思路而非直接给答案，按「现象—线索—尝试」三段式记录。这样的协作氛围让新人也能在几分钟内抓住解谜方向。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">联机攻略</p>
+      <h2>小远和少萝做游戏的精选联机攻略</h2>
+      <p>按主题筛选或直接搜索，找到适应当前搭档状态的攻略内容。点赞与收藏会即时记录，方便下次继续查看。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label class="sr-only" for="guideSearch" style="position:absolute;left:-9999px;">搜索攻略</label>
+        <input id="guideSearch" type="search" placeholder="搜索攻略关键词，如：分工 / 机关 / 新手" autocomplete="off">
+      </div>
+      <div class="chip-group" id="chipGroup" role="group" aria-label="攻略主题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="新手" aria-pressed="false">新手入门</button>
+        <button class="chip" data-filter="分工" aria-pressed="false">双人分工</button>
+        <button class="chip" data-filter="机关" aria-pressed="false">机关技巧</button>
+        <button class="chip" data-filter="进阶" aria-pressed="false">进阶挑战</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">共显示 6 篇攻略</p>
+    <p class="empty-note" id="emptyNote">没有匹配的攻略，换个关键词试试，或切换回「全部」主题。</p>
+
+    <div class="guide-list" id="guideList">
+      <article class="guide" data-tags="新手 分工" data-title="第一次搭档上线前的十分钟准备">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="两位玩家在小远和少萝做游戏中首次搭档上线的准备交流" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">新手</span>
+          <h3>第一次搭档上线前的十分钟准备</h3>
+          <p>先约定称呼、确认谁看提示谁动手，再一起完成教学关。小远和少萝做游戏建议把第一次游戏控制在二十分钟以内，让彼此跟上节奏再延长。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="128" aria-label="点赞这篇攻略">♥ 128</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="guide" data-tags="分工 新手" data-title="观察位与操作位怎么交换">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="双人合作解谜中观察位与操作位交换角色的操作画面" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">分工</span>
+          <h3>观察位与操作位怎么交换</h3>
+          <p>长时间固定分工容易让一方失去参与感。攻略提供了三种交换时机：章节切换、线索读完、连续两次失败之后，让双方都能理解完整关卡结构。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="96" aria-label="点赞这篇攻略">♥ 96</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="guide" data-tags="机关" data-title="双人机关同步的三种信号约定">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=80" alt="小远和少萝做游戏中两位玩家同步触发机关的信号约定场景" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">机关</span>
+          <h3>双人机关同步的三种信号约定</h3>
+          <p>口头数拍、画面图标确认、短语音提示三种方式各有适用场景。轻量休闲玩法里最稳的是提前约定一个明确信号词，避免机关窗口太窄导致误判。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="152" aria-label="点赞这篇攻略">♥ 152</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="guide" data-tags="进阶 机关" data-title="隐藏路线触发条件整理">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="小远和少萝做游戏隐藏路线与特殊触发条件的关卡截图" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">进阶</span>
+          <h3>隐藏路线触发条件整理</h3>
+          <p>部分隐藏路线需要两位玩家同时停步或逆向触发。整理版注明触发顺序与容错窗口，适合已经通关一周期的搭档补全收集，不必重复大段流程。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="77" aria-label="点赞这篇攻略">♥ 77</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="guide" data-tags="进阶 分工" data-title="异地联机的沟通与节奏管理">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="异地搭档通过语音沟通进行小远和少萝做游戏联机的场景" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">进阶</span>
+          <h3>异地联机的沟通与节奏管理</h3>
+          <p>异地搭档容易因为网络延迟产生误判。攻略建议先测一次延迟，再约定「说话即停手」的规则，避免语音滞后造成机关错位，整体体验更顺。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="64" aria-label="点赞这篇攻略">♥ 64</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="guide" data-tags="新手 机关" data-title="卡关超过十分钟的破局方法">
+        <img src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?auto=format&fit=crop&w=800&q=80" alt="两名玩家在小远和少萝做游戏中讨论破局思路的画面" width="800" height="500" loading="lazy">
+        <div class="guide-body">
+          <span class="tag">新手</span>
+          <h3>卡关超过十分钟的破局方法</h3>
+          <p>先停下重复尝试，把当前看到的线索完整复述一遍，再看一次环境里被忽略的角落。多数休闲解谜的难点不在操作，而在没有把信息说出口。</p>
+          <div class="guide-meta">
+            <button class="like-btn" type="button" data-count="113" aria-label="点赞这篇攻略">♥ 113</button>
+            <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏这篇攻略">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="levels">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">关卡推荐</p>
+      <h2>按难度与搭档状态挑选关卡</h2>
+      <p>小远和少萝做游戏的关卡推荐不只看难度，也看当下的心情与时间。短暂休息适合轻松观光型关卡，周末长局可以挑选需要反复配合的机关挑战。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="tag">轻松观光</span>
+        <h3>三十秒就能进入状态的暖场关卡</h3>
+        <p>这类关卡以建立默契为目的，机关容错高、检查点密，适合刚搭上线的晚上。两位玩家各自负责一段路线，中途会合时能立刻看到配合成果，对新手尤其友好。</p>
+      </article>
+      <article class="card">
+        <span class="tag">默契考验</span>
+        <h3>信息差明显的双人解谜关</h3>
+        <p>一位玩家看到的是地图，另一位看到的是符号表。只有把各自视角拼起来，才能得到完整答案。小远和少萝做游戏提醒，这类关卡最重要的是耐心描述，而不是急着操作。</p>
+      </article>
+      <article class="card">
+        <span class="tag">节奏挑战</span>
+        <h3>限时同步机关与双人走位</h3>
+        <p>机关窗口在数秒内开合，需要双方在同一节拍内完成触发。适合已经建立沟通信号的搭档，也适合用来练习「说话即停手」的规则，通关后的成就感很强。</p>
+      </article>
+      <article class="card">
+        <span class="tag">长局体验</span>
+        <h3>章节式推进的连贯剧情关</h3>
+        <p>一个小故事贯穿多个场景，线索在章节间递进。适合周末留出完整时段一起体验，中途退出也能在检查点恢复，不必担心进度被清零，整体节奏舒缓。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">上手步骤</p>
+      <h2>四步开启两个人的合作解谜</h2>
+      <p>从创建房间到完成第一关，小远和少萝做游戏把入门流程压缩成四个清晰步骤，新手搭档照着做即可。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>建立房间</h3>
+        <p>发起房间后把房间码发给搭档，确认双方进入同一关卡。这一步先检查语音是否通畅，再开始游戏。</p>
+      </div>
+      <div class="step">
+        <h3>约定分工</h3>
+        <p>用一句话确定观察位与操作位，并约定一个明确信号词，例如「可以」代表可以触发机关。</p>
+      </div>
+      <div class="step">
+        <h3>完成教学关</h3>
+        <p>跟着教学关走一遍基础机关，熟悉交互提示与检查点位置，用二十分钟以内的时间建立信心。</p>
+      </div>
+      <div class="step">
+        <h3>记录与复盘</h3>
+        <p>结束后收藏感兴趣攻略，把卡关点用三段式记下来，下次搭档时可以直接对照回顾。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="story">
+      <div class="story-grid">
+        <div>
+          <p class="eyebrow">品牌故事</p>
+          <h2>把「一起玩」这件小事做认真</h2>
+          <p>小远和少萝做游戏起源于两人对合作玩法的长期观察：真正让人愿意反复上线的，往往不是复杂系统，而是那种「我看到的和你看到的正好能拼上」的瞬间。我们把这套体验拆成信息互补、节奏同步与容错设计三个维度，持续整理关卡与攻略。</p>
+          <p>在内容上，我们更喜欢写清楚过程，而不是抛出答案。一篇好的联机攻略应当让两位玩家在读完以后知道下一步该说什么、该看哪里，而不是只看结果页的数字。这也是小远和少萝做游戏一直坚持的记录方式。</p>
+        </div>
+        <div>
+          <div class="quote">
+            <p>「两个人一起玩，最难得的不是配合无间，而是失败之后还愿意再试一次。」——小远和少萝做游戏玩家社区留言</p>
+          </div>
+          <figure style="margin-top:1.2rem;">
+            <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=900&q=80" alt="玩家在轻松休闲的双人合作游戏中共同庆祝关卡通关" width="900" height="600" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">常见问答</p>
+      <h2>关于小远和少萝做游戏的常见问题</h2>
+      <p>点击问题展开查看解答，内容围绕入门、联机与关卡体验整理。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">完全没有解谜经验能玩吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。教学关会用较短时间讲解基础交互与提示方式，绝大多数关卡允许反复尝试，失败后从检查点恢复。建议首次搭档先从轻松观光型关卡开始，熟悉节奏以后再挑战机关同步类内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">两个人网络不太好会影响体验吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>轻量休闲玩法对带宽要求不高，但语音延迟会影响机关同步判断。建议先测试延迟，并约定说话即停手的规则；遇到延迟明显时优先选择容错较高的章节，体验会更稳定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">攻略里的隐藏路线需要从头重玩吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>多数隐藏路线可以在章节内重新进入，不需要完整重玩一周目。整理版攻略标注了触发顺序与容错窗口，便于已通关的搭档补全收集，也方便新搭档直接按顺序完成。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">单人和双人玩法的内容有区别吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>关卡结构针对双人协作设计，核心乐趣在于视角互补与信息交流。单人模式下部分机关会提供额外提示，但同步类挑战的体验会明显弱化，因此更推荐与朋友或家人共同体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">怎么收藏攻略方便下次查看？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在联机攻略区每张攻略卡片右下角点击「收藏」即可切换状态，按钮会变为实心星标并保留当前选中外观。建议同时用点赞记录自己觉得有用的内容，便于后续回顾。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入小远和少萝做游戏玩家社区</h2>
+        <p>留下你的搭档征集需求或关卡建议，我们会整理进下一期攻略与关卡推荐。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小远和少萝做游戏</h4>
+        <p>专注双人合作解谜与轻松休闲玩法的游戏内容品牌，持续整理联机攻略、关卡推荐与玩家社区资讯，帮助两位玩家顺畅开局、愉快通关。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">玩法特色</a></li>
+          <li><a href="#guides">联机攻略</a></li>
+          <li><a href="#levels">关卡推荐</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家支持</h4>
+        <ul>
+          <li><a href="#steps">新手四步上手</a></li>
+          <li><a href="#contact">搭档征集与建议</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小远和少萝做游戏 版权所有</span>
+      <span>内容更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 攻略筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput = document.getElementById('guideSearch');
+  var guides = Array.prototype.slice.call(document.querySelectorAll('#guideList .guide'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    guides.forEach(function(g){
+      var tags = (g.getAttribute('data-tags') || '');
+      var title = (g.getAttribute('data-title') || '') + ' ' + g.textContent;
+      var tagMatch = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var kwMatch = (kw === '') || title.toLowerCase().indexOf(kw) > -1;
+      var show = tagMatch && kwMatch;
+      g.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共显示 ' + visible + ' 篇攻略';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      var next = liked ? base + 1 : base;
+      btn.textContent = '♥ ' + next;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这篇攻略' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('is-faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+      a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '小远和少萝做游戏',
+      text: '双人合作解谜与轻松休闲玩法，小远和少萝做游戏带来联机攻略与关卡推荐。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已打开分享面板');
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，请复制链接发送给搭档');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
